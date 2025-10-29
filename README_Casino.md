@@ -36,12 +36,6 @@ gcc casino_registros.c -o casino
 - `mejoresYPeores()` — ranking por neto y por satisfacción.
 - `integrarDatosParaDecision()` — mezcla métricas objetivas con percepción del cliente.
 
-## 🖼️ Capturas sugeridas
-- Menú principal.  
-- Listado con neto y satisfacción.  
-- Registro de jugadas/ingresos/premios.  
-- KPI y ranking.  
-- Integración de datos (INVERTIR / REVISAR).
 
 ## 📚 Referencias sugeridas (APA7)
 - Deitel, P., & Deitel, H. (2021). *C: How to Program* (11th ed.). Pearson.  
